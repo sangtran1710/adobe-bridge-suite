@@ -1,0 +1,40 @@
+{
+  "templateName": "Replace With Template Name",
+  "safeZones": {
+    "titleBand": {
+      "left": 240,
+      "top": 220,
+      "right": 1700,
+      "bottom": 760
+    }
+  },
+  "editableLayers": {
+    "title": {
+      "layerName": "TITLE",
+      "preferredFontFamily": "ReplaceFontFamily",
+      "preferredFontSize": 92,
+      "alignment": "ADBE Paragraph Center Justify",
+      "strictStyle": true,
+      "maxCharacters": 36
+    }
+  },
+  "requiredLayers": [
+    "title"
+  ],
+  "alignmentRules": [
+    {
+      "layer": "title",
+      "safeZone": "titleBand",
+      "mode": "center",
+      "tolerancePixels": 24
+    }
+  ],
+  "placementRules": {
+    "titleBand": {
+      "targetLayer": "title",
+      "bounds": "titleBand"
+    }
+  },
+  "overlapRules": [],
+  "trackMatteRules": []
+}

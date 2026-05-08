@@ -1,0 +1,1 @@
+scripts/replace-with-live-script.jsx

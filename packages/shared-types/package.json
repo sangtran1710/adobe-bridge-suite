@@ -1,0 +1,14 @@
+{
+  "name": "@adobe-bridge-suite/shared-types",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Shared schemas and payload definitions",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "build": "node -e \"import('./src/index.js')\"",
+    "doctor": "node -e \"import('./src/index.js').then(m=>console.log(JSON.stringify({package:'shared-types',exports:Object.keys(m)})))\""
+  }
+}

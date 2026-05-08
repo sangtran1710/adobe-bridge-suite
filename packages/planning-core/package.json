@@ -1,0 +1,14 @@
+{
+  "name": "@adobe-bridge-suite/planning-core",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Reusable planning and workflow logic",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "build": "node -e \"import('./src/index.js')\"",
+    "doctor": "node -e \"import('./src/index.js').then(m=>console.log(JSON.stringify({package:'planning-core',exports:Object.keys(m)})))\""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "adobe-bridge-suite",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Portable Adobe bridge starter kit for reusable editing and motion workflows",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "ae:cli": "npm --workspace @adobe-bridge-suite/after-effects-bridge run cli --",
+    "ae:doctor": "npm --workspace @adobe-bridge-suite/after-effects-bridge run doctor",
+    "ae:list-comps": "npm --workspace @adobe-bridge-suite/after-effects-bridge run cli -- list-comps",
+    "ae:probe": "npm --workspace @adobe-bridge-suite/after-effects-bridge run cli -- probe-active-shot",
+    "ae:validate-layout": "npm --workspace @adobe-bridge-suite/after-effects-bridge run cli -- validate-layout",
+    "ae:qa-preflight": "npm --workspace @adobe-bridge-suite/after-effects-bridge run cli -- qa-preflight",
+    "bootstrap:project": "powershell -ExecutionPolicy Bypass -File ./scripts/bootstrap-project.ps1",
+    "bootstrap:runtime": "node ./scripts/bootstrap-runtime.mjs",
+    "build": "npm run build --workspaces --if-present",
+    "doctor": "npm run doctor --workspaces --if-present",
+    "dev": "npm run dev --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "pr:doctor": "npm --workspace @adobe-bridge-suite/premiere-bridge run doctor",
+    "status:ae": "npm --workspace @adobe-bridge-suite/after-effects-bridge run status",
+    "status:pr": "npm --workspace @adobe-bridge-suite/premiere-bridge run status",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

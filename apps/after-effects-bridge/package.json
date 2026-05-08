@@ -1,0 +1,14 @@
+{
+  "name": "@adobe-bridge-suite/after-effects-bridge",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Reusable After Effects bridge application",
+  "type": "module",
+  "scripts": {
+    "build": "node -e \"import('./src/index.js')\"",
+    "cli": "node ./src/cli.js",
+    "doctor": "node ./src/cli.js doctor",
+    "init": "node ./src/cli.js init",
+    "status": "node ./src/cli.js status"
+  }
+}
